@@ -1,3 +1,12 @@
 import { Routes } from '@angular/router';
-
-export const routes: Routes = [];
+import { LandingPage } from './landing-page/landing-page';
+export const routes: Routes = [{
+    path: 'inicio',
+    component: LandingPage
+},
+{
+    path: '',
+    redirectTo: '/inicio',
+    pathMatch: 'full'
+}
+];
